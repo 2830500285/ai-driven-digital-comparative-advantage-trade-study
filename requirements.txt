@@ -1,0 +1,12 @@
+esda
+kaleido
+libpysal
+linearmodels
+matplotlib
+networkx
+numpy
+pandas
+plotly
+requests
+seaborn
+statsmodels
